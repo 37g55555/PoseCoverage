@@ -1,0 +1,5 @@
+numpy==2.4.6
+scipy==1.17.1
+faiss-gpu-cu12==1.14.1.post1
+dash==4.5.2
+plotly==6.5.2

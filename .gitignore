@@ -1,0 +1,21 @@
+# Local datasets and generated outputs
+/AMASS/
+/BONES_SEED
+/BVH/
+/body_models/
+/datasets/
+/processed/
+
+# Local environments and transient files
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
